@@ -1,5 +1,5 @@
 # 规则名称:GreatFireWall GFW
-# 规则统计:4487
+# 规则统计:4489
 
 payload:
   - '+.000webhost.com'
@@ -612,6 +612,7 @@ payload:
   - '+.businessinsider.com'
   - '+.businesstoday.com.tw'
   - '+.busu.org'
+  - '+.buygpt.pro'
   - '+.buzzorange.com'
   - '+.buzzsprout.com'
   - '+.bvpn.com'
@@ -854,6 +855,7 @@ payload:
   - '+.codeskulptor.org'
   - '+.cofacts.tw'
   - '+.coffeemanga.to'
+  - '+.cohere.com'
   - '+.coinbase.com'
   - '+.coinbene.com'
   - '+.coinex.com'
